@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/lavender-town-syndrome",
     "maintainers": [
       {
@@ -16,111 +16,222 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "lavender-town-syndrome",
     "name": "Lavender Town Syndrome",
-    "aliases": [],
-    "category": "|_INTERNET_FOLKLORE_|",
-    "subcategory": "Unknown",
-    "tags": [
-      "folklore",
-      "mythology"
+    "aliases": [
+      { "name": "Lavender Town Tone", "language": "English" },
+      { "name": "LTS", "language": "English", "meaning": "common abbreviation in creepypasta circles" }
     ],
-    "status": "documented",
+    "category": "URBAN_LEGEND",
+    "subcategory": "Video-game creepypasta",
+    "tags": [
+      "creepypasta",
+      "video-game-folklore",
+      "pokemon",
+      "japan",
+      "internet-folklore",
+      "moral-panic",
+      "debunked"
+    ],
+    "status": "debunked",
     "description": {
-      "summary": "Lavender Town Syndrome is an **internet urban legend and creepypasta** claiming that the music from Lavender Town in the original Pokémon Red and Green games (1996, Japan) caused mass illness and deaths among Japanese children.",
-      "full": "Lavender Town Syndrome is an **internet urban legend and creepypasta** claiming that the music from Lavender Town in the original Pokémon Red and Green games (1996, Japan) caused mass illness and deaths among Japanese children. The legend alleges that high-frequency tones in the music led to headaches, nosebleeds, and ultimately drove hundreds of children to suicide."
+      "summary": "Lavender Town Syndrome is a creepypasta — an explicitly fictional internet horror story — first posted in February 2010 alleging that the music of Lavender Town in 1996's Pokémon Red and Green caused suicides and illness in Japanese children. No newspaper records or epidemiological evidence support the claim.",
+      "full": "Lavender Town Syndrome is a creepypasta — a piece of internet horror fiction — that emerged in February 2010 and went on to become one of the canonical Pokémon-related online legends. The text alleges that the chiptune background music of Lavender Town in the 1996 Game Boy titles Pokémon Red and Pokémon Green (composed by Junichi Masuda) drove hundreds of Japanese children to suicide, headaches, brain haemorrhage and erratic behaviour through binaural beats and high-frequency tones audible only to children. The story originated as a Pastebin post on 21 February 2010, spread through 4chan's paranormal board (/x/), and was elaborated with photoshopped 'spectrograms' and fabricated newspaper references. No corresponding Japanese newspaper archive entries, coroner reports, or epidemiological records exist. The legend draws plausibility from the genuine in-universe creepiness of Lavender Town (a fictional graveyard town) and from confusion with the unrelated 1997 Dennō Senshi Porygon television incident, in which roughly 700 Japanese children were hospitalised after watching an episode of the Pokémon anime that contained a strobing red-and-blue sequence. Lavender Town Syndrome itself is uniformly classed as fiction; the Wikipedia article on Lavender Town treats it as 'an internet creepypasta' and notes that no underlying real event has been found."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "From Lavender Town (Japanese: シオンタウン Shion Town), the in-game graveyard settlement in 1996's Pokémon Red and Green, plus the medical-sounding 'Syndrome' to mimic a real illness.",
+      "meaning": "'A medical syndrome supposedly caused by the music of Lavender Town' — fictional construct of the creepypasta.",
+      "first_use": "Pastebin post titled 'Lavender Town Syndrome', 21 February 2010."
     }
   },
+
   "classification": {
     "taxonomy": {
-      "category": "|_INTERNET_FOLKLORE_|",
-      "type": "Unknown",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "category": "URBAN_LEGEND",
+      "type": "Creepypasta",
+      "subtype": "Video-game creepypasta",
+      "variant": "Pokémon (Generation I)"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "denno-senshi-porygon-incident", "name": "Dennō Senshi Porygon incident (1997)", "relationship": "related", "description": "Real 1997 Pokémon anime episode that triggered photosensitive seizures in Japanese viewers; frequently confused with Lavender Town Syndrome" },
+      { "id": "ben-drowned", "name": "BEN Drowned", "relationship": "similar", "description": "Major Nintendo-game-themed creepypasta from a similar online era" },
+      { "id": "slender-man", "name": "Slender Man", "relationship": "similar", "description": "Definitive 2009 internet-born creepypasta entity" },
+      { "id": "haunted-cartridge-tropes", "name": "Haunted-cartridge tropes", "relationship": "superset", "description": "Class of creepypasta in which old or rare game cartridges contain hidden malevolent content" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "features": [
+        { "feature": "Lavender Town background music", "description": "Original chiptune score of Lavender Town in the 1996 Pokémon Red / Green Game Boy titles, composed by Junichi Masuda; a deliberately atonal, eerie composition for the in-game graveyard town", "frequency": "always" },
+        { "feature": "Alleged 'binaural beats' and high-frequency tones", "description": "The creepypasta claims that the music encodes binaural beats and tones audible only to children; this claim is unsubstantiated", "frequency": "always" },
+        { "feature": "Photoshopped 'spectrograms'", "description": "The creepypasta and its derivatives circulate spectrogram-like images purportedly showing hidden tones; these are fabricated", "frequency": "common" }
+      ],
+      "morphology": "An internet text artifact — not a creature — defined by a piece of music, an alleged pathological response, and a body of fan-generated supporting fakes."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Alleged induction of suicide and illness", "description": "Claim, in the creepypasta, that hearing the Lavender Town music caused hundreds of Japanese children to commit suicide and others to suffer headaches, brain haemorrhages and erratic behaviour", "frequency": "always", "evidence_level": "speculation" },
+      { "ability": "Memetic spread", "description": "Documented ability of the legend to spread through Pastebin, 4chan, YouTube and creepypasta wikis with fan-elaborated 'evidence'", "frequency": "always", "evidence_level": "documented" }
+    ],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "variable",
+      "disposition": "neutral",
+      "social_structure": "solitary",
+      "habitat_preference": ["creepypasta wikis", "imageboards (4chan /x/)", "YouTube", "Pastebin"],
+      "diet": "Not applicable",
+      "patterns": [
+        "Periodic resurgence in YouTube videos and TikTok-era retellings",
+        "Frequently combined with the 1997 Dennō Senshi Porygon incident to lend false credibility",
+        "Used as a stock example of 'haunted-cartridge'-style video-game creepypasta"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "Internet-native phenomenon distributed through English- and Japanese-language creepypasta and Pokémon fan communities, with in-game setting in fictional Kanto, Japan.",
+      "continents": ["global online"],
+      "countries": ["United States (origin)", "Japan (in-game setting)"],
+      "regions": ["Pastebin", "4chan /x/", "creepypasta wikis", "YouTube"]
     },
     "hotspots": [],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
-        "circa": true,
-        "source": "Traditional folklore"
-      }
+        "date": "2010-02-21",
+        "circa": false,
+        "source": "Pastebin post titled 'Lavender Town Syndrome', 21 February 2010"
+      },
+      "peak_activity_periods": [
+        { "period": "2010–2014", "description": "Initial creepypasta peak: spread on 4chan /x/, YouTube and creepypasta wikis." },
+        { "period": "2018–present", "description": "Recurring resurgence on YouTube and TikTok video-essays of internet-folklore." }
+      ],
+      "seasonal_patterns": "Resurges around Halloween in English-language Pokémon-fan media."
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Born of late-2000s / early-2010s English-language imageboard creepypasta culture (4chan /x/, Creepypasta Wiki, Pastebin); riffs on the genuinely unsettling music and graveyard-themed content of Lavender Town in the 1996 Pokémon games.",
+      "earliest_accounts": "Pastebin post titled 'Lavender Town Syndrome', dated 21 February 2010.",
+      "folklore_connections": "Sits within the haunted-cartridge / haunted-game creepypasta tradition (e.g. BEN Drowned). Repeatedly conflated by fans with the unrelated, real 1997 Dennō Senshi Porygon Pokémon-anime seizure incident."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1996-02-27", "event": "Pokémon Red and Pokémon Green released for the Game Boy in Japan, including Lavender Town with its chiptune theme composed by Junichi Masuda", "significance": "Source of the music that the creepypasta would later claim was harmful", "source": "Wikipedia: Lavender Town" },
+      { "date": "1997-12-16", "event": "Pokémon anime episode 'Dennō Senshi Porygon' airs in Japan; flashing red-and-blue strobes hospitalise approximately 700 Japanese children with photosensitive seizures", "significance": "Real precedent later conflated with the Lavender Town Syndrome creepypasta", "source": "Wikipedia: Dennō Senshi Porygon (referenced in Lavender Town article)" },
+      { "date": "2010-02-21", "event": "Pastebin post titled 'Lavender Town Syndrome' originates the creepypasta", "significance": "Origin of the legend", "source": "Wikipedia: Lavender Town" },
+      { "date": "2010-03-01", "event": "Story spreads on 4chan's /x/ board within weeks of the original post", "significance": "Memetic launch of the creepypasta", "source": "Wikipedia: Lavender Town" }
+    ],
+    "modern_era": "Lavender Town Syndrome remains one of the most cited creepypastas in academic and journalistic discussion of internet folklore, regularly used as a case study of the way fan-generated media (photoshopped spectrograms, fake screencaps, fabricated news headlines) build false credibility for an internet legend."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
       "verified": 0,
       "disputed": 0,
-      "debunked": 0
+      "debunked": 0,
+      "date_range": { "earliest": "2010", "latest": "2026" }
     },
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
-    "audio": [],
-    "trace": []
+    "audio": [
+      {
+        "id": "lavender-town-evidence-music",
+        "type": "video-game music",
+        "name": "Lavender Town theme (Pokémon Red/Green, 1996)",
+        "date": "1996-02-27",
+        "description": "Chiptune background music for Lavender Town in Pokémon Red and Green, composed by Junichi Masuda. Genuinely intended as eerie graveyard-town music; the creepypasta retroactively reframes it as harmful.",
+        "status": "verified",
+        "analysis": "No documented evidence of binaural beats, child-only ultrasonic tones, or any health effect attributable to the track. The claims of the creepypasta are not supported by audio analysis.",
+        "source": "Wikipedia: Lavender Town"
+      }
+    ],
+    "trace": [],
+    "documentary": [
+      {
+        "id": "lavender-town-evidence-pastebin-2010",
+        "type": "creepypasta text",
+        "name": "Original Lavender Town Syndrome Pastebin post (2010-02-21)",
+        "date": "2010-02-21",
+        "description": "The originating text of the Lavender Town Syndrome legend, posted to Pastebin and subsequently republished across creepypasta wikis and 4chan /x/.",
+        "status": "verified",
+        "analysis": "The post is the documented origin of the legend; it is itself the artefact, not evidence of any underlying real event.",
+        "source": "Wikipedia: Lavender Town"
+      }
+    ]
   },
+
   "theories": {
     "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "scientific": [
+      {
+        "name": "Conflation with the Dennō Senshi Porygon incident",
+        "description": "The plausibility of the Lavender Town Syndrome legend within fan communities is partly explained by the very real 1997 Dennō Senshi Porygon Pokémon-anime incident, in which strobing red-and-blue effects hospitalised hundreds of Japanese children with photosensitive seizures. The two events are unrelated, but the existence of the documented seizure incident is repeatedly invoked to lend the creepypasta credibility.",
+        "proponents": ["Folklorists of internet creepypasta", "Wikipedia (Lavender Town article)"],
+        "evidence_cited": ["Documented Dennō Senshi Porygon TV incident, 16 December 1997", "Pattern of fan-claims that elide the two events"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "Creepypasta classification",
+        "description": "Mainstream sources, including Wikipedia, classify Lavender Town Syndrome as a creepypasta — an online horror story, not a real epidemiological event. No corroborating Japanese newspaper, coroner or health-ministry records exist. The 'evidence' artefacts (photoshopped spectrograms, fake newspaper screenshots) are fan-produced fakes.",
+        "proponents": ["Wikipedia: Lavender Town", "Internet-folklore researchers"],
+        "evidence_cited": ["Absence of corroborating Japanese press archives", "Traceable Pastebin origin (21 February 2010)", "Documented fan-fabrication of supporting media"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Late-2000s English-language creepypasta culture (4chan /x/, Creepypasta Wiki, Pastebin)",
+        "Haunted-cartridge / haunted-game subgenre"
+      ],
+      "stories": [
+        "Original Pastebin 'Lavender Town Syndrome' post (21 February 2010)",
+        "Subsequent fan elaborations adding photoshopped spectrograms and fake news headlines"
+      ],
+      "beliefs": "Treated within creepypasta communities as an explicitly fictional but evocative horror narrative; periodically resurfaces in mainstream coverage as an example of online moral panic."
     },
     "popular_culture": {
-      "literature": [],
+      "literature": [
+        "Original Pastebin creepypasta (2010)"
+      ],
       "film_tv": [],
-      "games": [],
-      "other": []
+      "games": [
+        "Pokémon Red / Green (Game Boy, Japan, 27 February 1996) — the source game"
+      ],
+      "music": [
+        "Lavender Town theme — Junichi Masuda (1996)"
+      ],
+      "other": [
+        "Recurring topic of YouTube and TikTok internet-folklore explainers"
+      ]
     }
   },
+
   "research": {
     "researchers": [],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "No medical or epidemiological research supports the claims of Lavender Town Syndrome; the legend is studied within internet-folklore and games-studies scholarship."
   },
-  "sources": []
+
+  "sources": [
+    {
+      "id": "wikipedia-lavender-town",
+      "type": "website",
+      "title": "Lavender Town",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Lavender_Town",
+      "accessed": "2026-05-07"
+    }
+  ]
 }

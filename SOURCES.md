@@ -1,36 +1,10 @@
-# Lavender Town Syndrome - Source Documentation
+# Sources & References — Lavender Town Syndrome
 
-## Overview
+Bibliography compiled from `api.json`. To add a source, edit `api.json` and regenerate.
 
-This document provides comprehensive source documentation for Lavender Town Syndrome. The entry includes 55+ sources from academic, historical, cultural, and research contexts.
+## Websites
 
-## Source Categories
-
-### Primary Sources
-- Original texts and historical documents
-- Religious texts and manuscripts
-- Cultural repositories and oral traditions
-
-### Academic Sources
-- Peer-reviewed research
-- University press publications
-- Scholarly monographs
-
-### Cultural Resources
-- Indigenous knowledge keepers
-- Cultural organizations
-- Community documentation
-
-### Contemporary Research
-- Modern investigations
-- Digital archives
-- Ongoing scholarly work
-
-## Full Bibliography
-
-[Detailed sources listed in main README.md file]
+- *Lavender Town*. Wikipedia. <https://en.wikipedia.org/wiki/Lavender_Town>
 
 ---
-
-*Last Updated: 2026-01-14*  
-*Version: 1.0.0*
+_Auto-generated from `api.json`._
